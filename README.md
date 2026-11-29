@@ -47,7 +47,7 @@ The dataset was reviewed and prepared for analysis in Excel.
 
 ## 5. Dashboard Preview
 
-![Amazon India Sales Dashboard](Amazon Sales Dashboard.png)
+![Amazon India Sales Dashboard](/Amazon Sales Dashboard.png)
 
 ## 6. Dashboard Analysis
 
